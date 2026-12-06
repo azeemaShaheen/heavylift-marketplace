@@ -9,6 +9,8 @@
 ![Year](https://img.shields.io/badge/2026-EA580C?style=for-the-badge)
 ![Deployment](https://img.shields.io/badge/Public_Deployment-Not_Available-18181B?style=for-the-badge)
 
+[![Watch Demo](https://img.shields.io/badge/Watch_Demo-EA580C?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=sUr0JfbrmU8)
+
 </div>
 
 ---
@@ -156,26 +158,61 @@ HeavyLift Marketplace is designed to address machinery rental requirements acros
 - Infrastructure development
 
 ---
+
 ## 📸 Application Screenshots
 
 ### Landing Page
 
+<div align="center">
+
 ![HeavyLift Landing Page](screenshots/landing-page.png)
+
+*HeavyLift Marketplace landing page.*
+
+</div>
 
 ### Admin Dashboard
 
+<div align="center">
+
 ![Admin Dashboard](screenshots/admin-dashboard.png)
+
+*Administrative dashboard featuring statistics and reporting.*
+
+</div>
 
 ### Machinery Categories
 
+<div align="center">
+
 ![Machinery Categories](screenshots/Machinery-category.jpeg)
 
+*Category-based machinery browsing interface.*
+
+</div>
+
 ---
+
 ## 🎬 Project Demonstration
 
-A recorded application demonstration is available, showcasing the working system, administrative dashboard, machinery management, location-based features and communication workflows.
+Watch the recorded demonstration of HeavyLift Marketplace, showcasing the working application, administrative dashboard, machinery management, location-based features and user workflows.
 
-The project is completed but is not currently publicly deployed.
+<div align="center">
+
+[![Watch Full Demo](https://img.shields.io/badge/Watch_Full_Demo_on_YouTube-EA580C?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=sUr0JfbrmU8)
+
+[![HeavyLift Demo](https://img.youtube.com/vi/sUr0JfbrmU8/0.jpg)](https://www.youtube.com/watch?v=sUr0JfbrmU8)
+
+*Click the thumbnail above to watch the complete application demonstration.*
+
+</div>
+
+| Detail | Status |
+|--------|--------|
+| Project Development | Completed |
+| Recorded Demonstration | Available on YouTube |
+| Public Deployment | Not Available |
+| Source Code | Not Included |
 
 ---
 
@@ -211,13 +248,13 @@ Through this project, we gained practical experience in:
 
 ## 👩‍💻 Project Team
 
-**Azeema Shaheen**
+### Azeema Shaheen
 
-[GitHub](https://github.com/azeemaShaheen) |
-[Portfolio](https://azeema-portfolio.vercel.app/) |
-[Resume](https://azeema-resume.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white)](https://github.com/azeemaShaheen)
+[![Portfolio](https://img.shields.io/badge/Portfolio-EA580C?style=flat-square&logo=vercel&logoColor=white)](https://azeema-portfolio.vercel.app/)
+[![Resume](https://img.shields.io/badge/Resume-18181B?style=flat-square)](https://azeema-resume.vercel.app/)
 
-**Mahnoor Asif**
+### Mahnoor Asif
 
 Final Year Project Team Member
 
