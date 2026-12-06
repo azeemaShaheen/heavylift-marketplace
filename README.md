@@ -156,7 +156,21 @@ HeavyLift Marketplace is designed to address machinery rental requirements acros
 - Infrastructure development
 
 ---
+## 📸 Application Screenshots
 
+### Landing Page
+
+![HeavyLift Landing Page](screenshots/landing-page.png)
+
+### Admin Dashboard
+
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+### Machinery Categories
+
+![Machinery Categories](screenshots/Machinery-category.jpeg)
+
+---
 ## 🎬 Project Demonstration
 
 A recorded application demonstration is available, showcasing the working system, administrative dashboard, machinery management, location-based features and communication workflows.
